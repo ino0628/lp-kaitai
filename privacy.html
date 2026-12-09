@@ -8,17 +8,33 @@
 <link rel="icon" type="image/png" href="https://kaitai.kurashi-annai.com/favicon.png">
 <title>プライバシーポリシー｜解体案内所</title>
 <style>
-:root{--ink:#1f2933;--sub:#52606d;--line:#e4e7eb;--accent:#2a7f62;--bg:#fbf8f3}
-body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:15px}
+:root{
+  /* 色（設計図 3章の表の外の色は使わない） */
+  --bg:#ffffff;--ink:#2b2b2b;--sub:#666666;--line:#d9ddda;--field:#949494;--face:#f4f5f3;
+  --accent:#1f6b52;--accent-dk:#17533f;--tint:#e9f2ee;--act:#c2410c;--act-dk:#9a3412;--mark:#fff1a8;--h3line:#c4cbc7;--tline:#d0d5d2;
+  /* 書体（案A＝OS のゴシック。Web フォントは読まない） */
+  --font:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;
+  /* 文字の段 */
+  --f12:12px;--f14:14px;--f15:15px;--f16:16px;--fbody:17px;--fh3:20px;--fh2:22px;--fh1:28px;
+  /* 角丸は2つだけ */
+  --r0:0;--r4:4px;
+  /* 組 */
+  --wrap:1120px;--colmain:760px;--colside:300px;--colgap:60px;
+  /* 昔の名前（図と LP の部品が読む）→ 新しい値へ */
+  --soft:var(--tint);--card:#fff;--r:var(--r4);--accent-ink:#fff;--muted:var(--sub)
+}
+@media (max-width:720px){:root{--fbody:16px;--fh3:18px;--fh2:20px;--fh1:20px}}  /* スマホの h1 は 20px（AA・FF の実測・12-09 v2） */
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.8;font-size:16px}
 .wrap{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:22px;margin:0 0 6px}
-h2{font-size:17px;margin:28px 0 8px;padding-left:10px;border-left:4px solid var(--accent)}
+h1{font-size:var(--fh1);line-height:1.45;margin:0 0 6px}
+h2{font-size:var(--fh3);line-height:1.45;margin:32px 0 12px;padding:10px 16px;border-left:6px solid var(--accent);background:var(--tint)}
 p{margin:8px 0}
 ul,ol{padding-left:20px}
-.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.sub{color:var(--sub);font-size:13px}
+.box{background:#fff;border:1px solid var(--line);border-radius:0;padding:14px 16px}
+.sub{color:var(--sub);font-size:14px}
 a{color:var(--accent)}
-footer{margin-top:40px;font-size:13px;color:var(--sub);border-top:1px solid var(--line);padding-top:16px}
+footer{margin-top:40px;font-size:12px;color:var(--sub);border-top:1px solid var(--line);padding-top:16px}
+footer a{display:inline-block;padding:12px 0}
 </style>
 </head>
 <body><div class="wrap">
